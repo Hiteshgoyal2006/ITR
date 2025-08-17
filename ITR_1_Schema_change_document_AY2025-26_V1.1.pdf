@@ -1,0 +1,68 @@
+Central Board of Direct Taxes,
+e-Filing Project
+AY 2025-26 - ITR 1 - Schema Change
+Document
+Version 1.1
+30 July 2025
+Directorate of Income Tax (Systems)
+E-2, A.R.A. Centre, Ground Floor
+Jhandewalan Extension
+New Delhi – 110055
+Page 1
+
+
+--- PAGE 1 ---
+
+CBDT_e-Filing_ITR_1_Schema_Changes_for_AY 2025-26 V 1.1
+Document Revision List
+Document Name: ‘ITR 1 Schema Changes for AY 2025-26’
+Version Number: 1.1
+Revision Details
+Version No. Revision Date Revision Description Page Number
+1.1 30 July,2025 Refer Section 2.1 5
+1.0 30 May,2025 Initial Release NA
+Page 2
+
+
+--- PAGE 2 ---
+
+CBDT_e-Filing_ITR_1_Schema_Changes_for_AY 2025-26 V 1.1
+Contents
+1. Purpose ............................................................................................. 5
+2. Release changes ................................................................................. 5
+2.1 Schema changes as on 30th July, 2025 to the Original
+Schema released on 30th May, 2025 .......................................................... 5
+Page 3
+
+
+--- PAGE 3 ---
+
+CBDT_e-Filing_ITR_1_Schema_Changes_for_AY 2025-26 V 1.1
+List of Tables
+Table 1: 30 July, 2025 Changes ..................................................................... 5
+Page 4
+
+
+--- PAGE 4 ---
+
+CBDT_e-Filing_ITR_1_Schema_Changes_for_AY 2025-26 V 1.1
+1. Purpose
+The purpose of this document is to track the changes done in ITR 1 Schema post first
+release.
+2. Release changes
+Below section describes the list of JSON schema changes since the first
+production release of the schema for Assessment year 2025-26.
+2.1 Schema changes as on 30th July, 2025 to the Original
+Schema released on 30th May, 2025
+Table 1: 30 July, 2025
+Changes
+Change
+S.N JSON Root Element JSON Element Change
+Description
+Name
+1. UsrDeductUndChapVIA PRANNum Modified Length updated
+2. Sch80DInsDtls InsurerName Modified Length updated
+
+
+--- PAGE 5 ---
+
